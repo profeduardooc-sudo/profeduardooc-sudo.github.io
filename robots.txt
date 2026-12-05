@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://profeduardooc-sudo.github.io/sitemap.xml
