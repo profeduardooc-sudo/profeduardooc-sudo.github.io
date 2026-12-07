@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://profeduardooc-sudo.github.io/sitemap.xml
+Sitemap: https://xn--cesolueseltricas-hpb4b5q.com.br/sitemap.xml
