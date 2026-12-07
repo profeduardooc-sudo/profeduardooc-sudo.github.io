@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="CE Soluções Elétricas">
+  <rect width="100" height="100" rx="22" fill="#0B1F33"/>
+  <!-- C: arco amarelo com ponto branco -->
+  <path d="M52 35.5A19.5 19.5 0 1 0 52 64.5" fill="none" stroke="#FFC400" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="30.5" cy="50" r="3.6" fill="#fff"/>
+  <!-- E: traços brancos, o do meio vira um raio -->
+  <path fill="#fff" d="M58 30h22.5a4 4 0 0 1 0 8H66v24h14.5a4 4 0 0 1 0 8H62a4 4 0 0 1-4-4V34a4 4 0 0 1 4-4z"/>
+  <path fill="#FFC400" d="M68 44.5h17l-6.5 4.6H86L71.5 59l3.2-6.2H68z"/>
+</svg>
