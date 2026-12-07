@@ -27,7 +27,7 @@ window.SITE_CONFIG = {
 
   /* ---------- REDES SOCIAIS (endereço completo) ---------- */
   redes: {
-    instagram: 'https://www.instagram.com/eduardoosiqueira/',
+    instagram: 'https://www.instagram.com/ce_solucoeseletricas/',
     youtube: 'https://www.youtube.com/@EduardoSiqueira_Aulas',
     linkedin: 'https://www.linkedin.com/in/carlos-eduardo-siqueira-a44920192/'
   },
