@@ -262,9 +262,9 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 .float-badge svg { width: 30px; height: 30px; padding: 6px; border-radius: 10px; }
 .float-badge strong { display: block; font-size: .88rem; line-height: 1.2; }
 .float-badge small { display: block; font-size: .74rem; color: var(--ink-soft); line-height: 1.3; }
-.badge-award { left: -48px; bottom: 70px; }
+.badge-award { left: -48px; bottom: 40px; }
 .badge-award svg { background: var(--yellow); color: var(--navy); }
-.badge-norm { right: -36px; top: 30%; animation-delay: -2.5s; }
+.badge-norm { right: -36px; top: 7%; animation-delay: -2.5s; }
 .badge-norm svg { background: var(--green); color: #fff; }
 @keyframes float { 50% { transform: translateY(-10px); } }
 
@@ -556,7 +556,7 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
   .hero-visual { width: min(320px, 82%); }
   .float-badge { max-width: 210px; padding: .6rem .8rem; }
   .badge-award { left: -14%; bottom: 40px; }
-  .badge-norm { right: -12%; top: 30%; }
+  .badge-norm { right: -12%; top: 7%; }
 
   .stats-grid { grid-template-columns: 1fr 1fr; }
   .stat { padding: 1.6rem .8rem; }
@@ -745,6 +745,22 @@ svg { width: 1em; height: 1em; flex-shrink: 0; }
 .gallery-item svg { width: 40px; height: 40px; }
 .gallery-item figcaption { font-size: .9rem; font-weight: 600; text-align: center; padding: 0 .5rem; }
 .g-wide { grid-column: span 2; aspect-ratio: auto; }
+
+/* Fotos reais */
+.photo-img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; border-radius: 16px; background: var(--navy-2); }
+.gallery-photo { position: relative; overflow: hidden; padding: 0; border: 0; background: var(--navy-2); }
+.gallery-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: transform .5s; }
+.gallery-photo:hover img { transform: scale(1.04); }
+.gallery-photo:not(.g-wide) { aspect-ratio: 3 / 4; }
+.gallery-photo.g-wide img { object-position: 50% 22%; }
+.gallery-photo figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 2.2rem 1rem .9rem; text-align: left;
+  color: #fff; background: linear-gradient(transparent, rgba(11, 31, 51, .85));
+}
+@media (max-width: 600px) {
+  .gallery-photo.g-wide { aspect-ratio: 4 / 3; }
+  .gallery-photo:not(.g-wide) { aspect-ratio: 3 / 4; }
+}
 
 @media (max-width: 1024px) {
   .edu-grid, .values-grid { grid-template-columns: 1fr 1fr; }
