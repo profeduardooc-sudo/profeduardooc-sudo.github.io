@@ -31,7 +31,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap"></noscript>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261208b">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261208c">
   <!-- DADOS ESTRUTURADOS -->
   <script type="application/ld+json">
 {
@@ -160,9 +160,32 @@
     </div>
 
     <div class="hero-visual reveal" style="--d:2">
-      <div class="photo-frame">
+      <div class="photo-frame showcase" data-showcase aria-roledescription="carrossel" aria-label="Projetos que eu desenvolvo">
         <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-        <img class="photo-img" src="assets/img/fotos/eduardo-painel-oculos.jpg" alt="Eduardo Siqueira em frente a um painel elétrico de automação" width="824" height="1100" fetchpriority="high">
+        <div class="sc-stage">
+          <figure class="sc-slide is-active" data-dur="6000">
+            <video src="assets/img/projetos/quadro-fusion.mp4" poster="assets/img/projetos/quadro-fusion-poster.jpg" width="480" height="600" muted playsinline preload="auto" aria-label="Montagem em 3D de um quadro de distribuição no Fusion"></video>
+            <figcaption><strong>Quadro de distribuição</strong><span>Montagem em 3D · Fusion</span></figcaption>
+          </figure>
+          <figure class="sc-slide" data-dur="5000">
+            <img src="assets/img/projetos/quadro-frontal.jpg" alt="Vista frontal do quadro com disjuntores e DR nos trilhos DIN" width="480" height="600" loading="lazy">
+            <figcaption><strong>Disjuntores e DR no trilho</strong><span>Vista frontal · Fusion</span></figcaption>
+          </figure>
+          <figure class="sc-slide sc-cad" data-dur="5000">
+            <img class="sc-zoom" src="assets/img/projetos/planta-casa.jpg" alt="Planta baixa de uma casa desenhada no AutoCAD" width="693" height="467" loading="lazy">
+            <figcaption><strong>Planta baixa residencial</strong><span>Projeto · AutoCAD</span></figcaption>
+          </figure>
+          <figure class="sc-slide sc-cad" data-dur="5000">
+            <img src="assets/img/projetos/planta-cotas.jpg" alt="Cotagem da planta no AutoCAD, com a medida de 2,85 m" width="560" height="335" loading="lazy">
+            <figcaption><strong>Cotas e medidas</strong><span>Detalhamento · AutoCAD</span></figcaption>
+          </figure>
+        </div>
+        <div class="sc-dots" role="group" aria-label="Escolher projeto">
+          <button type="button" class="is-active" aria-label="Quadro em 3D"></button>
+          <button type="button" aria-label="Vista frontal do quadro"></button>
+          <button type="button" aria-label="Planta baixa"></button>
+          <button type="button" aria-label="Cotas da planta"></button>
+        </div>
       </div>
     </div>
   </div>
@@ -444,8 +467,8 @@
   <svg><use href="assets/img/icons.svg#i-whats"/></svg>
 </a>
 
-<script src="assets/js/config.js?v=20261208b"></script>
-<script src="assets/js/main.js?v=20261208b"></script>
-<script src="assets/js/integracoes.js?v=20261208b"></script>
+<script src="assets/js/config.js?v=20261208c"></script>
+<script src="assets/js/main.js?v=20261208c"></script>
+<script src="assets/js/integracoes.js?v=20261208c"></script>
 </body>
 </html>

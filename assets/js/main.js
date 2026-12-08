@@ -95,6 +95,34 @@
   }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
   items.forEach((el) => io.observe(el));
 
+  /* Vitrine de projetos (Início): troca imagens e vídeos com transição */
+  document.querySelectorAll('[data-showcase]').forEach((box) => {
+    const slides = [...box.querySelectorAll('.sc-slide')];
+    const dots = [...box.querySelectorAll('.sc-dots button')];
+    const calmo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let i = 0, timer = null;
+    const show = (n) => {
+      clearTimeout(timer);
+      slides[i].classList.remove('is-active'); dots[i] && dots[i].classList.remove('is-active');
+      const v0 = slides[i].querySelector('video'); if (v0) v0.pause();
+      i = (n + slides.length) % slides.length;
+      const s = slides[i];
+      s.classList.add('is-active'); dots[i] && dots[i].classList.add('is-active');
+      if (calmo) return;
+      const v = s.querySelector('video');
+      if (v) {
+        v.currentTime = 0;
+        const p = v.play();
+        v.onended = () => show(i + 1);
+        if (p && p.catch) p.catch(() => { timer = setTimeout(() => show(i + 1), +s.dataset.dur || 5000); });
+      } else {
+        timer = setTimeout(() => show(i + 1), +s.dataset.dur || 5000);
+      }
+    };
+    dots.forEach((d, n) => d.addEventListener('click', () => show(n)));
+    show(0);
+  });
+
   /* Ano atual no rodapé */
   const ano = document.getElementById('ano');
   if (ano) ano.textContent = new Date().getFullYear();
