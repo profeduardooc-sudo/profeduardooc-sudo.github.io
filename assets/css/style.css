@@ -1296,3 +1296,6 @@ button:disabled { opacity: .7; cursor: wait; }
 .p-cover.p-cover-img img { height: 100%; width: auto; display: block; transition: transform .4s; }
 .product:hover .p-cover-img img { transform: scale(1.05); }
 .p-cover.p-cover-img .p-type { z-index: 1; }
+a.ebook-cover { display: block; cursor: pointer; }
+.ebook-info h3 a { color: inherit; text-decoration: none; }
+.ebook-info h3 a:hover { color: var(--yellow); }
