@@ -1325,3 +1325,6 @@ a.ebook-cover { display: block; cursor: pointer; }
   .sc-slide figcaption span { font-size: .68rem; }
   .sc-slide.sc-cad img { padding: 4% 3% 30%; }
 }
+.card-ebook-next { display: grid; grid-template-columns: 92px 1fr; gap: 1.1rem; align-items: start; }
+.card-ebook-next .next-cover { width: 92px; height: auto; border-radius: 4px 8px 8px 4px; box-shadow: 0 12px 24px rgba(0,0,0,.4); }
+@media (max-width: 600px) { .card-ebook-next { grid-template-columns: 72px 1fr; } .card-ebook-next .next-cover { width: 72px; } }
