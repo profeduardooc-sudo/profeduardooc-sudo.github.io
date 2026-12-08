@@ -93,7 +93,9 @@
   /* ---------- 4. Links de compra ---------- */
   const compra = C.linksDeCompra || {};
   document.querySelectorAll('[data-buy]').forEach((a) => {
-    const url = compra[a.dataset.buy];
+    // Se o botão já tem um link de pagamento no HTML, ele vale mesmo sem config
+    const fixo = a.getAttribute('href');
+    const url = compra[a.dataset.buy] || (fixo && fixo !== '#' ? fixo : '');
     if (url) {
       a.href = url;
       a.target = '_blank';
