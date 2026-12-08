@@ -1288,3 +1288,11 @@ button:disabled { opacity: .7; cursor: wait; }
   .cookie-actions .btn { flex: 1; }
   .has-cookie-banner .whats-float { bottom: 190px; }
 }
+
+/* Capa real de e-book (imagem) */
+.ebook-cover.ebook-cover-img { padding: 0; background: #141b38; }
+.ebook-cover.ebook-cover-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.p-cover.p-cover-img { justify-content: center; align-items: center; padding: 0; background: #141b38; }
+.p-cover.p-cover-img img { height: 100%; width: auto; display: block; transition: transform .4s; }
+.product:hover .p-cover-img img { transform: scale(1.05); }
+.p-cover.p-cover-img .p-type { z-index: 1; }

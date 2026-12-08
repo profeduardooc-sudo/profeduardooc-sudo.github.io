@@ -48,7 +48,7 @@ window.SITE_CONFIG = {
   /* ---------- LINKS DE COMPRA (Hotmart, Kiwify etc.) ----------
      Cada produto tem um apelido. Cole o link de venda ao lado. */
   linksDeCompra: {
-    'ebook-nbr5410': ''
+    'ebook-eletricidade-basica-1': 'https://pay.kiwify.com.br/aORjf3k'
   },
 
   /* ---------- REELS DO INSTAGRAM ----------
