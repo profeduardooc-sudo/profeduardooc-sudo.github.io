@@ -51,9 +51,9 @@ window.SITE_CONFIG = {
     // Kiwify
     'ebook-eletricidade-basica-1': 'https://pay.kiwify.com.br/aORjf3k',
     'ebook-eletricidade-basica-2': 'https://pay.kiwify.com.br/JNH4bzB',
-    // Hotmart: cole o link quando a Hotmart aprovar (vazio = botão "em breve")
-    'ebook-eletricidade-basica-1-hotmart': '',
-    'ebook-eletricidade-basica-2-hotmart': ''
+    // Hotmart
+    'ebook-eletricidade-basica-1-hotmart': 'https://go.hotmart.com/J108858109A',
+    'ebook-eletricidade-basica-2-hotmart': 'https://go.hotmart.com/B108858006N'
   },
 
   /* ---------- REELS DO INSTAGRAM ----------

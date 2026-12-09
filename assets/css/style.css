@@ -1264,8 +1264,8 @@ button:disabled { opacity: .7; cursor: wait; }
 .link-btn span { flex: 1; }
 .link-whats { background: var(--green); border-color: var(--green); }
 .link-whats svg { color: #fff; }
-.link-yellow { background: var(--yellow); border-color: var(--yellow); color: var(--navy); }
-.link-yellow svg { color: var(--navy); }
+.link-btn.link-yellow { background: var(--yellow); border-color: var(--yellow); color: var(--navy); }
+.link-btn.link-yellow svg { color: var(--navy); }
 .link-ghost { background: transparent; border-style: dashed; }
 .link-new { font-size: .65rem; font-weight: 800; letter-spacing: .1em; padding: .2rem .5rem; border-radius: 6px; background: var(--red); color: #fff; }
 .links-foot { margin-top: 2.2rem; text-align: center; display: grid; gap: 1rem; justify-items: center; color: rgba(244,239,230,.55); }
