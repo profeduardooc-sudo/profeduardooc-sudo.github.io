@@ -1328,3 +1328,43 @@ a.ebook-cover { display: block; cursor: pointer; }
 .card-ebook-next { display: grid; grid-template-columns: 92px 1fr; gap: 1.1rem; align-items: start; }
 .card-ebook-next .next-cover { width: 92px; height: auto; border-radius: 4px 8px 8px 4px; box-shadow: 0 12px 24px rgba(0,0,0,.4); }
 @media (max-width: 600px) { .card-ebook-next { grid-template-columns: 72px 1fr; } .card-ebook-next .next-cover { width: 72px; } }
+
+/* ---------- E-books em destaque no início (Kiwify + Hotmart) ---------- */
+.ebook-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+.ebook-card {
+  display: grid; grid-template-columns: 170px 1fr; gap: 1.6rem; align-items: start;
+  background: linear-gradient(135deg, var(--navy-2), var(--navy-3));
+  border: 1px solid rgba(47, 128, 237, .3); border-radius: 20px; padding: 1.8rem;
+}
+.ebook-card-cover { display: block; border-radius: 6px 12px 12px 6px; overflow: hidden; box-shadow: 0 22px 40px rgba(0,0,0,.45); transform: perspective(800px) rotateY(-8deg); transition: transform .4s; }
+.ebook-card:hover .ebook-card-cover { transform: perspective(800px) rotateY(0) scale(1.03); }
+.ebook-card-cover img { display: block; width: 100%; height: auto; }
+.ebook-card-body h3 { font-size: 1.3rem; font-weight: 800; color: #fff; margin: .6rem 0 .5rem; }
+.ebook-card-body > p { color: rgba(244, 239, 230, .78); font-size: .95rem; }
+.ebook-card .checklist { margin: .4rem 0 1rem; }
+.ebook-card .checklist li { font-size: .92rem; }
+.ebook-buy { border-top: 1px solid rgba(244, 239, 230, .12); padding-top: 1rem; }
+.ebook-buy .price { display: block; line-height: 1; }
+.buy-label { font-size: .85rem; font-weight: 700; color: var(--paper); margin: .7rem 0 .5rem; }
+.buy-options { display: flex; flex-wrap: wrap; gap: .6rem; }
+.buy-options .btn { flex: 1 1 180px; justify-content: center; }
+.btn-hotmart { background: #f04e23; color: #fff; box-shadow: 0 8px 24px rgba(240, 78, 35, .3); }
+.btn-hotmart:hover { box-shadow: 0 12px 30px rgba(240, 78, 35, .45); }
+.btn.is-pending { background: transparent; color: rgba(244, 239, 230, .6); border: 1px dashed rgba(244, 239, 230, .3); box-shadow: none; cursor: default; pointer-events: none; }
+.btn.is-pending svg { display: none; }
+.buy-note { text-align: center; color: rgba(244, 239, 230, .7); font-size: .9rem; margin: 1.4rem 0 0; }
+.soon-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; margin-top: 2.4rem; }
+@media (max-width: 1024px) {
+  .ebook-duo { grid-template-columns: 1fr; max-width: 680px; margin-inline: auto; }
+}
+@media (max-width: 600px) {
+  .ebook-card { grid-template-columns: 1fr; padding: 1.4rem; }
+  .ebook-card-cover { width: 170px; margin: 0 auto; }
+  .buy-options .btn { flex: 1 1 100%; }
+  .soon-row { grid-template-columns: 1fr; }
+}
+.ebook-card-body h2 { font-size: 1.3rem; font-weight: 800; color: #fff; margin: .6rem 0 .5rem; line-height: 1.25; }
+.p-foot:has(.p-buy) { flex-wrap: wrap; }
+.p-buy { display: flex; flex-direction: column; gap: .4rem; }
+.p-buy .btn { justify-content: center; }
+.product .btn.is-pending { color: var(--ink-soft); border-color: var(--line); }

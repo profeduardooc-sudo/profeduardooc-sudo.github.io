@@ -100,6 +100,13 @@
       a.href = url;
       a.target = '_blank';
       a.rel = 'noopener';
+    } else if (a.hasAttribute('data-optional')) {
+      // Plataforma ainda sem link (ex.: Hotmart em aprovação): mostra "em breve"
+      a.removeAttribute('href');
+      a.removeAttribute('target');
+      a.classList.add('is-pending');
+      a.setAttribute('aria-disabled', 'true');
+      a.firstChild.textContent = a.firstChild.textContent.replace('Comprar na ', '').trim() + ' · em breve ';
     } else {
       a.href = 'cursos.html#lista-espera';
       a.removeAttribute('target');
