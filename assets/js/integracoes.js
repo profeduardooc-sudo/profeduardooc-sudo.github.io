@@ -51,8 +51,10 @@
   };
   const waLink = (msg) => 'https://wa.me/' + (waNumber || PH_WA) + (msg ? '?text=' + encodeURIComponent(msg) : '');
 
-  document.querySelectorAll('a[href^="https://wa.me/' + PH_WA + '"]').forEach((a) => {
-    a.href = waLink(a.dataset.waMsg || defaultMsg());
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach((a) => {
+    // Mantém a mensagem que o link já tiver; senão usa a "ficha" do botão ou da página
+    const txt = new URL(a.href).searchParams.get('text');
+    a.href = waLink(txt || a.dataset.waMsg || defaultMsg());
     if (waNumber) {
       removeProv(a);
       replaceText(a, PH_WA_TEXT, formatPhone(waNumber));

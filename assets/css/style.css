@@ -1368,3 +1368,7 @@ a.ebook-cover { display: block; cursor: pointer; }
 .p-buy { display: flex; flex-direction: column; gap: .4rem; }
 .p-buy .btn { justify-content: center; }
 .product .btn.is-pending { color: var(--ink-soft); border-color: var(--line); }
+
+/* Botão de WhatsApp por serviço */
+.wa-service { margin: .4rem 0 0 .8rem; vertical-align: middle; }
+@media (max-width: 600px) { .wa-service { margin: .8rem 0 0; display: flex; width: 100%; justify-content: center; } }

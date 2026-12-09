@@ -15,11 +15,13 @@ window.SITE_CONFIG = {
   /* ---------- WHATSAPP ----------
      Número com 55 + DDD + número, só algarismos. Ex.: '5521987654321' */
   whatsapp: {
-    numero: '5521995184649',
-    // Mensagem que já aparece escrita quando a pessoa clica no botão
-    mensagemPadrao: 'Olá, Eduardo! Vim pelo seu site e gostaria de conversar.',
-    mensagemOrcamento: 'Olá, Eduardo! Vim pelo seu site e gostaria de um orçamento.',
-    mensagemCursos: 'Olá, Eduardo! Vim pelo seu site e quero saber sobre os cursos e e-books.'
+    numero: '5521989774602',
+    // Mensagens que já aparecem escritas quando a pessoa clica no botão.
+    // Funcionam como uma "ficha": o cliente completa e você recebe o resumo pronto.
+    // (\n = nova linha; *texto* = negrito no WhatsApp)
+    mensagemPadrao: 'Olá, Eduardo! Vim pelo site.\n*Assunto (projeto, automação, treinamento, curso/e-book):* \n*Cidade/bairro:* \n*Resumo do que preciso:* ',
+    mensagemOrcamento: 'Olá, Eduardo! Vim pelo site e quero um orçamento.\n*Serviço (projeto, automação, treinamento):* \n*Imóvel ou empresa:* \n*Cidade/bairro:* \n*Resumo do que preciso:* ',
+    mensagemCursos: 'Olá, Eduardo! Vim pelo site e quero saber sobre cursos e e-books.\n*Interesse (e-book Vol. 1, Vol. 2, minicursos):* \n*Minha dúvida:* '
   },
 
   /* ---------- E-MAIL ---------- */
