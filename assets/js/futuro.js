@@ -5,7 +5,6 @@
    - barra de progresso de rolagem
    - brilho que segue o cursor
    - cartões que inclinam em 3D com luz
-   - títulos que "decodificam" ao aparecer
    Tudo desliga sozinho para quem pede menos movimento.
    ========================================================= */
 (function () {
@@ -121,41 +120,4 @@
     });
   }
 
-  /* ---------- 6. Títulos que "decodificam" ---------- */
-  const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*+=<>/\\⚡';
-  const decodificar = (el) => {
-    if (!el.hasAttribute('aria-label')) el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
-    const nos = [];
-    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-    while (walker.nextNode()) if (walker.currentNode.nodeValue.trim()) nos.push(walker.currentNode);
-    nos.forEach((no) => {
-      const final = no.nodeValue;
-      let frame = 0;
-      const total = 22;
-      (function passo() {
-        frame++;
-        const revelado = Math.floor((frame / total) * final.length);
-        no.nodeValue = final.split('').map((ch, i) =>
-          i < revelado || ch === ' ' ? ch : CHARS[(Math.random() * CHARS.length) | 0]).join('');
-        if (frame < total) requestAnimationFrame(passo); else no.nodeValue = final;
-      })();
-    });
-  };
-  const alvos = document.querySelectorAll('.hero h1, .page-hero h1, .section-head h2');
-  const io = new IntersectionObserver((ents) => {
-    ents.forEach((e) => {
-      if (!e.isIntersecting) return;
-      setTimeout(() => decodificar(e.target), 150);
-      io.unobserve(e.target);
-    });
-  }, { threshold: .4 });
-  const iniciar = () => alvos.forEach((el) => io.observe(el));
-  const raiz = document.documentElement;
-  if (raiz.classList.contains('fx-intro-on')) {
-    // espera a abertura terminar para os títulos decodificarem na frente do visitante
-    const mo = new MutationObserver(() => {
-      if (!raiz.classList.contains('fx-intro-on')) { mo.disconnect(); setTimeout(iniciar, 350); }
-    });
-    mo.observe(raiz, { attributes: true, attributeFilter: ['class'] });
-  } else iniciar();
 })();
