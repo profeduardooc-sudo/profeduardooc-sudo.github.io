@@ -222,7 +222,7 @@ body::before {
   border: 1px solid var(--fx-border) !important;
   box-shadow: 0 14px 40px rgba(0, 0, 0, .35);
 }
-.fx-tilt { transform-style: preserve-3d; will-change: transform; transition: opacity .45s ease, transform .25s ease, box-shadow .3s, border-color .3s !important; }
+.fx-tilt { transform-style: preserve-3d; will-change: transform; transition: transform .25s ease, box-shadow .3s, border-color .3s !important; }
 .fx-tilt::after {
   /* luz que segue o mouse */
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
@@ -307,12 +307,8 @@ input:focus, select:focus, textarea:focus {
 }
 
 /* ---------- Animação de entrada mais "digital" ---------- */
-/* entrada rápida e leve: aparece logo que chega na tela */
-.js .reveal {
-  transform: translateY(14px);
-  transition: opacity .45s ease, transform .45s cubic-bezier(.2, .7, .2, 1);
-  transition-delay: calc(var(--d, 0) * 50ms);
-}
+/* SEM animação de aparecer: todo texto já fica visível ao rolar (pedido do Eduardo) */
+.js .reveal, .js .reveal.is-visible { opacity: 1; transform: none; filter: none; transition: none; }
 
 /* ---------- Acessibilidade: menos movimento ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -459,8 +455,7 @@ html.fx-intro-on body { overflow: hidden; }
 @keyframes fx-in-up { from { opacity: 0; transform: translateY(8px); letter-spacing: .9em; } to { opacity: 1; transform: none; } }
 
 
-/* durante a abertura, o conteúdo fica "esperando" e entra quando as portas abrem */
-html.fx-intro-on .js .reveal, .js.fx-intro-on .reveal.is-visible { opacity: 0; transform: translateY(14px); }
+
 /* quando o logo entra, o circuito recua para o nome ficar bem legível */
 .fx-circuit { transition: opacity .5s; }
 .fx-intro.is-logo .fx-circuit { opacity: .35; }
