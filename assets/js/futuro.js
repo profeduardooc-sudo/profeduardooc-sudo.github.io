@@ -56,7 +56,7 @@
     const montar = () => {
       w = sec.clientWidth; h = sec.clientHeight;
       cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const n = Math.round(Math.min(90, (w * h) / 14000));
+      const n = Math.round(Math.min(70, (w * h) / 16000));
       pts = Array.from({ length: n }, () => ({
         x: Math.random() * w, y: Math.random() * h,
         vx: (Math.random() - .5) * .45, vy: (Math.random() - .5) * .45,
@@ -96,9 +96,7 @@
           ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(mx, my); ctx.stroke();
         }
         ctx.fillStyle = 'rgba(' + a.c + ',.9)';
-        ctx.shadowColor = 'rgba(' + a.c + ',1)'; ctx.shadowBlur = 8;
         ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
-        ctx.shadowBlur = 0;
       }
     })();
   });
