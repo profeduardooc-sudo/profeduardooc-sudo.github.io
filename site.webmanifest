@@ -1,0 +1,14 @@
+{
+  "name": "Eduardo Siqueira | Elétrica, Automação e Educação",
+  "short_name": "Eduardo S.",
+  "lang": "pt-BR",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#141A33",
+  "theme_color": "#141A33",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
