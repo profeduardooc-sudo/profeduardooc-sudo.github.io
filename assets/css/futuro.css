@@ -469,11 +469,10 @@ html.fx-intro-on body { overflow: hidden; }
 .fx-name .w { display: inline-block; white-space: nowrap; }
 
 /* ajustes de grade após remoções (dez/2026) */
-.stats-grid { grid-template-columns: repeat(3, 1fr); }
+.stats-grid { grid-template-columns: repeat(2, 1fr); }
 .audience-grid { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 860px) {
   .stats-grid { grid-template-columns: 1fr 1fr; }
-  .stats-grid .stat:last-child { grid-column: 1 / -1; }
   .audience-grid { grid-template-columns: 1fr; }
 }
 
